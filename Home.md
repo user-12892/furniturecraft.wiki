@@ -1,1 +1,1 @@
-Welcome to the furniturecraft wiki!
+# FurniturCraft Wiki!
